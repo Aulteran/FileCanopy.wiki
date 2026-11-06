@@ -1,5 +1,3 @@
-# Configuration
-
 Set these in `.env` next to `compose.yaml`, then run `docker compose up -d --wait`. Empty means off, unless the default is listed. Keep `.env` private (`chmod 600`).
 
 ## Required and core

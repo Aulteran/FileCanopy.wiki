@@ -1,5 +1,3 @@
-# Backups
-
 FileCanopy has two backup layers. Use both.
 
 | Layer | What it covers | Where it lives |

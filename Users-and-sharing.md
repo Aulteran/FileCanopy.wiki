@@ -1,5 +1,3 @@
-# Users and sharing
-
 ## Accounts
 
 - The first account is the administrator, created during setup with the one-time token. There are no default credentials.

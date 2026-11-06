@@ -1,5 +1,3 @@
-# FileCanopy wiki
-
 FileCanopy is a self-hosted, open-source file manager for folders that already exist on your disk. Your ordinary files stay where they are, as normal files and folders you can open without the app. The database stores metadata, not a replacement copy of your files.
 
 **Status: first beta.** Images are published as `beta` on GitHub Container Registry. The `1.0.0` release is not published yet. Docker is the supported platform. Native Proxmox LXC is deferred and not supported. ARM64 is not shipped in the first beta.

@@ -1,5 +1,3 @@
-# Upgrading and releases
-
 ## Branches
 
 | Branch | Purpose |

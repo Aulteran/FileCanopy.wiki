@@ -1,5 +1,3 @@
-# Troubleshooting
-
 Start with the logs and the health status:
 
 ```sh

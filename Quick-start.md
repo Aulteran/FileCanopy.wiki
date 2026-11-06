@@ -1,5 +1,3 @@
-# Quick start
-
 This runs FileCanopy from published images. You need Docker Engine (Linux containers) and Docker Compose 2.24 or newer. You do not need the source code, a registry login, or any AI service.
 
 ## 1. Create a folder and get the compose file

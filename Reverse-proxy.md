@@ -1,5 +1,3 @@
-# Reverse proxy
-
 The web container listens on `127.0.0.1:8080` only. To reach FileCanopy from other devices, put a reverse proxy with HTTPS in front of it. Tested configurations for Nginx Proxy Manager, nginx, Caddy, Traefik and Cloudflare Tunnel are in [`deploy/proxy/`](https://github.com/Aulteran/FileCanopy/tree/dev/deploy/proxy).
 
 ## Nginx Proxy Manager (start here)

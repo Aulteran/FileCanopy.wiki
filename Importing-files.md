@@ -1,5 +1,3 @@
-# Importing files
-
 FileCanopy works with real folders. Files you import stay ordinary files in the library.
 
 ## Setup import

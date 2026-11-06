@@ -1,5 +1,3 @@
-# Security and reporting
-
 ## Report a vulnerability
 
 Use [GitHub private vulnerability reporting](https://github.com/Aulteran/FileCanopy/security/advisories/new). A GitHub account is required.

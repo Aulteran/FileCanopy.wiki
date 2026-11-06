@@ -1,5 +1,3 @@
-# AI and OCR options
-
 FileCanopy works completely without AI. Nothing in this page is needed for files, sharing, search by name, or backups. AI and OCR are optional, and an outage in them never blocks basic file management.
 
 ## Privacy rules that always apply
